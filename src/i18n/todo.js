@@ -1,0 +1,3 @@
+const fs=require('fs'),L=require('./lib');const H=/[가-힣]/;const js=L.split(fs.readFileSync('/home/claude/ping-master/index.html','utf8'))[1];const D=JSON.parse(fs.readFileSync('en.dict.json')),Z=JSON.parse(fs.readFileSync('zh.dict.json'));const todo=new Set();let full=0;
+for(const o of L.lits(js)){if(!H.test(o.v))continue;if(D.whole[o.v]!==undefined&&Z.whole[o.v]!==undefined){full++;continue;}for(const r of o.v.split(/[<>"]/))if(H.test(r)&&(D.run[r]===undefined||Z.run[r]===undefined))todo.add(r);}
+console.log(full,todo.size,[...todo].join('').length);fs.writeFileSync('todo.txt',[...todo].join('\n===\n'));

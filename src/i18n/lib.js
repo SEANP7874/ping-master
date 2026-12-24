@@ -1,0 +1,3 @@
+const fs=require('fs'),acorn=require('acorn'),walk=require('acorn-walk');
+exports.split=h=>{let best=null;const re=/<script>([\s\S]*?)<\/script>/g;let m;while(m=re.exec(h))if(!best||m[1].length>best[1])best=[m.index+8,m[1].length];const [i,n]=best;return [h.slice(0,i),h.slice(i,i+n),h.slice(i+n)];};
+exports.lits=js=>{const ast=acorn.parse(js,{ecmaVersion:2023});const out=[];walk.full(ast,n=>{if(n.type==='Literal'&&typeof n.value==='string')out.push({s:n.start+1,e:n.end-1,k:'s'});else if(n.type==='TemplateElement')out.push({s:n.start,e:n.end,k:'t'});});out.sort((a,b)=>a.s-b.s);for(const o of out)o.v=js.slice(o.s,o.e);return out;};

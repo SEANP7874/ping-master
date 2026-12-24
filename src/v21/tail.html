@@ -1,0 +1,11 @@
+</script>
+
+  <script>
+  if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;
+    // 새 버전이 준비되면 실행 직후(20초 안, 경기 밖)에는 바로 새로 고침 · 그 뒤에는 다음 실행 때 적용
+    navigator.serviceWorker.addEventListener('controllerchange',()=>{if(rl||!had)return;let inMatch=false;try{inMatch=(typeof mode!=='undefined'&&mode==='match');}catch(e){}if(performance.now()<20000&&!inMatch){rl=true;location.reload();}});
+    window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js?v=202612250220').then(r=>{try{r.update();}catch(e){}}).catch(()=>{});});}
+  // 설치형 앱에서 화면 꺼짐 방지(경기 중) · 뒤로가기 실수 방지
+  try{if('wakeLock' in navigator)document.addEventListener('pointerdown',function w(){navigator.wakeLock.request('screen').catch(()=>{});document.removeEventListener('pointerdown',w);});}catch(e){}
+  </script>
+  </body></html>

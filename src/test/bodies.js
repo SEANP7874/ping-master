@@ -1,0 +1,7 @@
+const L=require('./lib');(async()=>{const {b,p,errs}=await L.start({dpr:1.5});const E=(f,a)=>p.evaluate(f,a);const w=t=>p.waitForTimeout(t);await L.newGame(p);await L.enter(p);await E(()=>{S.flags.tutDone=1;});
+const C=[['m','slim','m_slim','R'],['f','big','f_big','L'],['f','kid','f_kid','R'],['m','elder','m_elder','R'],['m','big','m_big','L'],['f','muscle','f_muscular','R']];let i=0;
+for(const c of C){await E(c=>{const q=S.players[1];q.look={...q.look,sex:c[0],body:c[1],pool:c[2],_mx:1,num:7,sn:3,bd:c[1]==='slim'?2:0};q.hand=c[3];q.lv=9;q.special2=null;startMatch(q.id,'basic');},c);await w(7500);await E(()=>{try{endCut&&endCut();}catch(e){}});await p.mouse.click(195,300);await w(900);await p.screenshot({path:'b'+i+'.png'});
+ if(i<2){await E(()=>{setAnim(M.p,'win');});await w(700);await p.screenshot({path:'bw'+i+'.png'});await E(()=>{M.gauge=100;M.gLock=0;spUI();document.querySelector('#btnSp').click();});await w(500);await p.screenshot({path:'bs'+i+'.png'});}
+ await E(()=>{stopPlay();M=null;TM=null;});await w(400);i++;}
+for(const k of ['multi','foot','serve','spin']){await E(k=>{S.trainLeft=2;S.players[1].cond=100;S.players[1].inj=0;startTraining(k,S.players[1].id,'mid');},k);await w(5200);await p.screenshot({path:'t_'+k+'.png'});await E(()=>{finishTraining();});await w(900);if(k==='multi')await p.screenshot({path:'t_res.png'});await E(()=>{modalOnClose=null;closeModal();});}
+console.log(errs);await b.close();})();

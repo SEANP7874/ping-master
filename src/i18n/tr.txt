@@ -1,0 +1,472 @@
+Side part|侧分
+Layered cut|层次剪
+Buzz cut|寸头
+Shaved|光头
+Slicked back|背头
+Spiky|刺猬头
+High pony|高马尾
+Curly perm|卷发
+Twin buns|丸子头
+Balanced|均衡
+Few surprises|变数较小
+Attack|进攻
+Bigger swings · costs more condition|胜负波动大 · 状态消耗大
+Beats weaker rivals reliably|稳胜较弱的对手
+{a} drills a forehand into the corner|{a}正手命中角落
+{a} wins a gritty rally|{a}顽强相持后得分
+Service ace by {a}|{a}发球直接得分
+{a} reads the spin and returns it|{a}看清旋转回了过去
+{a} clips the line with a backhand|{a}反手擦线得分
+Beaten by {b}'s fast attack|被{b}的快攻打穿
+{b} scores with a deep drive|{b}弧圈球打到底线得分
+{a}'s receive hits the net|{a}接发球下网
+{b} catches us off guard|{b}出其不意
+{a} is a step late|{a}慢了半拍
+{a} is on a run, momentum is ours|{a}连续得分，士气正旺
+The bench is getting loud|替补席沸腾起来
+Their momentum, we must break it|对方势头正盛，必须打断
+{a} looks tense|{a}表情凝重
+Game 1|第1局
+Time-out|暂停
+A quick word from the bench|可以在场边说一句话
+Go on the attack|大胆进攻
+Slow down, your rhythm|放慢，按你的节奏来
+I trust you|我相信你
+Faster|加速
+{a} vs {b}, here we go|{a} 对 {b}，比赛开始
+ of 3|局
+It works, the attack comes alive|指示奏效，进攻活了
+Too forced, errors pile up|进攻过猛，失误增多
+A deep breath, calm again|调整呼吸，恢复稳定
+A nod, and a new look in the eyes|点点头，眼神变了
+A nod|点点头
+Time-out: ~|暂停：
+~· ~|局 
+~ wins!|获胜！
+~ loses|落败
+To result|看结果
+~singles|单打
+You play|亲自操作
+Win odds|胜算
+Auto line-up|自动排阵
+Best of 3 singles. Tap a slot, then pick a player below.|三场单打两胜即赢。先点格子，再从下方选人。
+Auto move · 4 buttons|自动移动 · 4个按钮
+Manual move · rewards ×1.6|手动移动 · 奖励×1.6
+Weakness ~|弱点 
+~ · Serve habits ~| · 发球习惯 
+Play|出战
+First professional win|职业首胜
+Other matches|其他比赛
+Basics|基本功
+Rest|休息
+Talk|谈心
+Video|录像
+Mon|周一
+Wed|周三
+Fri|周五
+Prospect|新秀
+Regular|主力
+Star|王牌
+National|国手
+Legend|传奇
+Heavy wrist|沉稳手腕
+PERFECT window +4%|PERFECT区间 +4%
+First strike|先发制人
+Special charge +10%|必杀技充能 +10%
+Finisher|终结本能
+Timing +8% from 9 points|9分起判定 +8%
+Ace shot|王牌一击
+Start gauge +25|开场能量 +25
+Defense|防守
+Wide vision|视野开阔
+GOOD window +5%|GOOD区间 +5%
+Tenacity|韧劲
+Timing +6% when behind|落后时判定 +6%
+Halves rival specials|对手必杀技威力减半
+GOOD window +8%|GOOD区间 +8%
+Quick recovery|快速恢复
+Condition +6 weekly|每周状态 +6
+Pacing|体力管理
+Match fatigue -30%|比赛疲劳 -30%
+Immersion|专注
+Schedule growth +15%|日程训练成长 +15%
+Iron nerve|大心脏
+Team odds · strong at deuce|团体赛胜算 · 擅长平分
+~ skill points +| 技能点 +
+~ reached| 达成
+Weekly plan|培养日程
+Coach's pick|教练推荐
+Wkd|周末
+This week's plan is done. You can plan again next week.|本周日程已结束，下周可重新安排。
+|
+Fail chance ~|失败率 
+Restores condition · bond|恢复状态 · 羁绊
+~ max| 上限
+Cond. +17|状态 +17
+Bond +4|羁绊 +4
+Same drill on the same day becomes joint training: growth +25%. Low condition makes training fail.|同一天选择相同训练会变成合练，成长 +25%。状态太低训练会失败。
+Later|稍后
+Start week|开始日程
+Failed|失败
+Great!|大成功！
+Good feel|手感不错
+~ became a close friend|成为好搭档
+Condition +|状态 +
+Bond up|羁绊提升
+No plan was set, so the coach ran training|未安排日程，由教练代为训练
+Joint training|合练
+~ are now close friends|成为好搭档
+~ has found the feel!|找到感觉了！
+~ was too heavy-legged to train well|身体沉重，训练没练好
+Training together lifts the mood|一起训练，气氛活跃起来
+A calm, solid day of training|平稳地完成了一天训练
+Growth this week|本周成长
+No visible change (progress is building up)|暂无明显变化（成长正在积累）
+Bond +|羁绊 +
+~ rank reached| 级达成
+Skill point +1|技能点 +1
+Morale +10|士气 +10
+Fans +|粉丝 +
+Congratulations!|恭喜！
+Restaurant kid|小饭馆的孩子
+Coach, my family runs a soup place. My parents want me to take it over. Can I really keep playing?|教练，我家开汤饭馆。爸妈希望我接手。我……还能继续打球吗？
+Let's show them your game|让他们看看你的球
+You'd invite my parents to the arena? ...Okay. I won't let them down!|您要请我爸妈来赛场？……好，我不会丢脸的！
+Shop work is good training too|店里的活也是好训练
+Haha, these wrists carried trays for years. Spin is my thing.|哈哈，端盘子练出来的手腕，旋转我有信心。
+Empty seats|空着的座位
+My parents' seats were empty again. The shop was busy. I'm fine, really.|爸妈的座位今天也空着。说是店里忙。没事，真的。
+Sit down beside them|默默坐到身边
+...Thank you. It helps to have someone here.|……谢谢。有人在旁边，好受多了。
+I recorded today's match|我把今天的比赛录下来了
+Can I send it home? Dad will watch it over and over.|能发给家里吗？爸爸一定会反复看的。
+A bowl of soup|一碗汤饭
+Dad asked me what time my next match is. First time ever. What face should I play with?|爸爸第一次问我下场比赛几点。我该用什么表情上场呢？
+Smile like always|像平时一样笑
+Smiling I can do. Customers trained me well.|笑我很在行，都是招呼客人练出来的。
+With a winner's face|用赢家的表情
+Yes. I'll win first, then laugh or cry.|好。先赢下来，之后哭还是笑再说。
+Two seats|两个人的座位
+See those two seats? They closed the shop to come today. Coach, I'm not scared of anything now.|看到了吗？那两个座位。今天他们关了店过来。教练，我现在一点都不怕了。
+Go show them|去打给他们看
+This paddle is my signboard. Watch me!|这块球拍就是我的招牌。看好了！
+You're already our star|你早就是我们的招牌了
+...I'll remember that all my life.|……这句话我会记一辈子。
+The scar on the knee|膝盖上的伤疤
+This scar? Surgery in middle school. Everyone said I was finished. Do you think so too?|这道疤？初中时做过手术。大家都说我完了。教练也这么想吗？
+You decide when it ends|结束由你自己决定
+...No one ever told me that. I'm in your hands.|……第一次有人这么说。请多关照。
+So that's why your feet are so precise|难怪你的脚步这么准
+You noticed. I learned to read more so I could run less.|您看出来了。为了少跑，我学会了多看。
+Rainy day|下雨天
+My knee knows the rain first. I don't want to skip today, but my body won't listen.|一下雨膝盖最先知道。今天不想缺练，可身体不听话。
+Rest is training too|今天休息也是训练
+I never knew resting was this hard. Double tomorrow.|没想到休息这么难。明天我加倍练。
+Let's train the upper body|改练上肢吧
+There's a way! A thousand backhands, here I go.|原来还有办法！反手一千个，开始。
+An old teammate|昔日队友
+A friend from before my surgery plays for our rival. They looked surprised. "Still playing?"|手术前的队友现在在对手队里。看到我很惊讶，问我还在打吗。
+Not still. Just starting.|不是还在打，是才刚开始
+Just starting. I'll tell them exactly that.|才刚开始。嗯，这句话我原样还给他。
+Answer with the ball|用球来回答
+That's faster than words. The first point is mine.|比说话快多了。第一分我来拿。
+Showing the scar|露出伤疤
+No knee guard today. I've nothing to hide anymore. Coach, I can run to the very end.|今天不戴护膝了。没必要再藏了。教练，我能跑到最后。
+I'll watch to the end|我会看到最后
+Then I'll show you everything, to the last ball.|那我就把最后一球都打给您看。
+You are this team's proof|你就是这支队伍的证明
+Proof that people who get back up can win. Okay, I'll do it.|重新站起来的人也能赢的证明。好，我会做到。
+The last train|末班车
+Home is two hours away, so I need the last train. But can I hit just one more box of balls?|回家要两个小时，得赶末班车。可是……能再打一筐吗？
+Let's hit, I'll drive you|一起打，我送你回去
+Really? Then two boxes! No, one and a half!|真的？那打两筐！不，一筐半！
+Save some for tomorrow's you|留给明天的你
+Tomorrow's me... Okay. I'll take the first train.|明天的我……好。明天我坐首班车来。
+The old paddle|旧球拍
+The head of my hometown gym gave me this paddle. I know it's time to change, but I can't let go.|这块球拍是老家体育馆馆长送的。知道该换了，可就是放不下。
+Just change the rubber|只换胶皮吧
+The handle stays the same. He'd like that too.|拍柄没变。馆长也会高兴的。
+One more win with that paddle|用它再赢一次
+It's a promise. This paddle retires with a win!|说好了。这块球拍要以胜利退役！
+A letter from home|来自家乡的信
+Kids back home wrote to me. They want to be like me. But I'm nobody yet.|老家的孩子们写信来了，说想成为我这样的人。可我还什么都不是。
+To someone, you're everything|对某些人来说，你已经是全部
+...I should write back. With even better news.|……我得回信。还要带上更好的消息。
+Let's invite those kids|把孩子们请来吧
+Really? Then I can't lose that day!|真的吗？那天绝对不能输了！
+On the first train|坐首班车的人
+I remember my first train to the city. I only looked out the side, I was scared. Now I look ahead.|想起第一次坐首班车进城那天。因为害怕，只敢看窗外。现在我只看前方。
+The summit is ahead|前面就是顶峰
+Let's go together, Coach. No last train to worry about.|一起去吧，教练。这次不用担心末班车。
+You made that road|路是你走出来的
+Then I'll make it wide, for the kids behind me.|那我要把路开得宽宽的，让后面的孩子好走。
+The champion's sibling|冠军的弟妹
+My sister and brother were both national players. I was always someone's sibling. What will you call me?|哥哥姐姐都是国手，我一直只是谁的弟妹。教练会怎么叫我？
+By your own name|叫你的名字
+...Yes. Please say it loud.|……好。请大声叫我的名字。
+Our future ace|未来的王牌
+That's a bit embarrassing... but not bad.|有点难为情……不过不坏。
+Compared|比较
+A reporter asked again who's the strongest in my family. I couldn't answer.|记者又问我，兄弟姐妹里谁最强。我没答上来。
+It's fine not to answer yet|现在答不上来也没关系
+You're the first to say so. I'll practice. Answering, too.|第一次有人说没关系。我会练习的，包括怎么回答。
+Next time I'll answer for you|下次我替你回答
+What will you say? ...A secret? Not fair!|您要怎么说？……保密？太过分了！
+Another way|另一条路
+My family's style is the drive. But I have the most fun chopping. Is that okay?|我家的打法是弧圈球。可我削球时最开心。这样可以吗？
+The fun one is the right one|开心的就是正确答案
+Then from today I make my own style!|那从今天起，我的打法我自己来定！
+Use both as weapons|两个都当武器
+Family style plus mine. Rivals will be so confused.|家传打法加上我自己的。对手会晕头转向吧？
+My name|我的名字
+Can you hear it? The crowd is calling my name. Not someone's sibling. Mine.|听到了吗？观众席在喊我的名字。不是谁的弟妹，是我的名字。
+Let's make them louder|让他们喊得更响
+I'll make them shout till they're hoarse!|我会让他们喊到嗓子哑！
+It was always your name|那本来就是你的名字
+You were the first to call it. I won't forget.|最先叫我名字的是教练您。我不会忘的。
+The weight of an ace|王牌的重量
+Everyone just says I'll win. Nobody ever tells me I might lose.|大家都只说我会赢。没有人告诉我也可能会输。
+You're our ace even if you lose|输了你也是我们的王牌
+...Ha. First coach who's said that. I like it.|……哈。第一次有教练这么说。我喜欢。
+Then just don't lose|那不输不就行了
+Okay, simple. Not bad.|好，够简单。不坏。
+The gym at dawn|清晨的体育馆
+I like dawn, when no one's here. Only the sound of the ball. Today I hear your footsteps too.|我喜欢没有人的清晨，只听得见球声。不过今天还听见了你的脚步声。
+Feed some balls|给你喂球
+We're in sync. Not every day, just sometimes is fine.|挺合拍嘛。不用每天，偶尔就好。
+Watch quietly|静静看着
+I like that you're quiet. It helped me focus.|不说话真好。多亏你，我很专注。
+Younger eyes|后辈的目光
+The young ones copy my form. It's a burden, but strangely it doesn't feel bad.|小家伙们在学我的动作。有压力，但奇怪的是感觉不坏。
+Teach them a thing or two|教他们一手
+Fine. But I won't be sorry if they cry.|好。不过哭了我可不管。
+Just show them your back|让他们看你的背影就好
+My back, huh. Then I'd better stand straighter.|背影啊。那我得站得更直才行。
+At the summit|在顶峰
+I thought I climbed alone. I looked back and everyone was there. Coach, this time we all go up.|我以为是一个人爬上来的。回头一看大家都在。教练，这次一起上去吧。
+Lead the way|你走在前面
+Leave it to me. Watch my back.|交给我。身后就拜托你了。
+Side by side|并肩走吧
+Side by side. Not bad either.|并肩啊。那也不坏。
+Bond +8 · Morale +8|羁绊 +8 · 士气 +8
+Condition +30 · Form up|状态 +30 · 势头上升
+Fans +40 · Fan mood +4|粉丝 +40 · 粉丝满意度 +4
+Teammates: Bond +4 · EXP +12|其他选手羁绊 +4 · EXP +12
+Talent awakened ~|天赋觉醒 
+~ · Skill points +2| · 技能点 +2
+All stats +0.3 · Skill points +2|全能力 +0.3 · 技能点 +2
+'s story ~|的故事 
+Story 「|故事「
+Continue|继续
+A growth chart appears after a few weeks|几周后会出现成长曲线
+Overall rating over time|综合能力变化
+Stats|能力
+Skills|技能
+Story|故事
+Manage|管理
+Stat points: ~|能力点 
+~ available (+0.5 each)|个可用（每点 +0.5）
+Growth|成长记录
+Change|重新选择
+Choose|选择
+Earn points from levels and ranks|升级或升阶可获得点数
+Learned|已习得
+Training perks|训练特长
+Bond ~|羁绊 
+Next story ~|下个故事 
+All stories shared|所有故事已完成
+See new story|观看新故事
+Bond grows with talks, matches together and time-outs. The last story awakens talent.|谈心日程、一起比赛和暂停都会提升羁绊。最后的故事会觉醒天赋。
+Footprints|足迹
+No records yet|暂无记录
+~ seasons · Wage ~|赛季 · 周薪 
+Personality|性格
+Growth type|成长类型
+Grip · Rubber|握拍 · 胶皮
+Physio ~|理疗 
+Overall|综合
+Bond|羁绊
+Skill 「|技能「
+Merch shop|周边商店
+Merch sales +|周边销售 +
+No merch bonus|无周边加成
+Player lounge|选手休息室
+Bond gain +|羁绊提升 +
+% · Weekly morale +|% · 每周士气 +
+No bond bonus|无羁绊加成
+Analysis lab|战力分析室
+Shows odds for each line-up · singles odds +|显示各阵容胜算 · 单打胜算 +
+Odds are hidden|无法查看胜算
+Operations|运营
+Budget +120|预算 +120万
+PR|宣传
+Fans +120|粉丝 +120
+Growth|培养
+All: skill point +1|全员技能点 +1
+Contest|胜负
+Trust +8 · Fame +3|信任 +8 · 名声 +3
+Cost check|费用检查
+Budget +40|预算 +40万
+All: morale -4|全员士气 -4
+Cost savings|节省费用
+Ticket bundle|套票
+Home gate income +40%|主场门票收入 +40%
+On away weeks: budget +15|客场周预算 +15万
+Ticket bundle presale|套票预售
+New tables|更换球台
+Timing windows +6% this match|本场判定区间 +6%
+Budget -35|预算 -35万
+New merch|周边新品
+120 merch items in stock|周边入库120个
+Budget -20|预算 -20万
+Street campaign|街头宣传
+Fans +35|粉丝 +35
+No cost|无代价
+TV show|上电视
+Fans +75|粉丝 +75
+All: condition -8|全员状态 -8
+Fan signing|粉丝签名会
+Fan mood +10 · Fans +15|粉丝满意度 +10 · 粉丝 +15
+Ace: condition -8|王牌状态 -8
+Kids' class|儿童课堂
+Fans +25 · All: bond +2|粉丝 +25 · 全员羁绊 +2
+Budget -10|预算 -10万
+Training camp|集中合宿
+Schedule growth +60%|日程训练成长 +60%
+All: condition -10|全员状态 -10
+Guest coach|特别教练
+Schedule growth +100%|日程训练成长 +100%
+Budget -60|预算 -60万
+Guest coach fee|邀请特别教练
+Team dinner|聚餐
+All: bond +5 · morale +6|全员羁绊 +5 · 士气 +6
+Team holiday|集体休假
+All: condition +25|全员状态 +25
+Schedule growth halved|日程训练成长减半
+Win bonus|赢球奖金
+If we win: all morale +12|获胜则全员士气 +12
+If we win: budget -30|获胜则预算 -30万
+All in|背水一战
+If we win: budget +80|获胜则预算 +80万
+If we lose: board trust -5|落败则董事会信任 -5
+Scouting|情报战
+Better odds in singles 1 and 3|第1、3单打胜算上升
+Rival analysis|对手分析
+Away supporters|客场应援团
+Better singles odds · Fans +10|单打胜算上升 · 粉丝 +10
+Budget -25|预算 -25万
+Supporters' bus|应援团大巴
+Club policy this week|本周经营方针
+Pick one card. Collect three of a color for a bonus.|选择一张。集齐三张同色卡可获得奖励。
+Pick a card|请选择卡片
+」 go|」执行
+Operations set bonus|运营套装奖励
+~ set complete|套装完成
+All-in paid off|背水一战成功
+Extra bundle ticket income|套票额外收入
+Merch shop extra sales ~|周边商店额外销售 
+This is our offer. We hope for a good partnership.|这是我们的提案。希望能建立良好的关系。
+Look how our fans have grown|粉丝已经涨了这么多
+We'll repay you with results|我们会用成绩回报
+We want double|要给我们翻倍
+Weekly fee|每周赞助费
+First offer|首次报价
+Patience|耐心
+-season deal|个赛季合约
+Extra term: ~|附加条件：
+~ achieved: +|达成时 +
+Success ~|成功率 
+~ per week, sign|万签约
+Next time|下次再说
+You make a good point.|您说得很有说服力。
+All right. I'll convince head office.|好的，我去说服总部。
+I'll trust that look in your eyes.|我相信您的眼神。
+Let's forget we had this talk.|这次就当没谈过吧。
+That would be difficult.|这有点为难。
+Our budget is fixed.|我们的预算是固定的。
+That's asking a bit much.|这个要求有点过分了。
+Boardroom|董事会室
+Finance office|财务室
+Sponsor lounge|赞助商休息室
+Ticket office|售票处
+Staff room|职员室
+Facilities|设施工程
+~ deals · wk ~|份 · 每周 
+Total Lv ~|等级合计 
+Fame|名声
+We're in the black this season. There's room to invest.|本赛季有盈余，可以投资。
+Spending is above income. Please check the fixed costs.|支出超过收入，请检查固定费用。
+New offers: ~|新提案 
+. Shall we negotiate?|份。去谈谈吧。
+No offers right now. More fans will change that.|现在没有提案。粉丝多了就会不一样。
+Fans complain that tickets are expensive.|票价偏高，粉丝有怨言。
+The current price looks right.|现在的价格很合适。
+Merch sells best on a winning streak!|连胜时周边卖得最好！
+We're out of stock. Fill up before a home match!|没有库存了。主场比赛前补货吧！
+Good staff outlast good players.|好职员比选手待得更久。
+Facilities cost upkeep every week, so choose the order well.|设施每周都要维护费，顺序要想好。
+◀ Building|◀ 大楼
+Next: ~|下一级：
+Max level|最高等级
+Total level × 4 = weekly upkeep (|设施等级合计 × 4万 = 每周维护费（
+At this rate you won't keep your seat, Coach.|再这样下去，你的位置难保，教练。
+Prove it with results. We are watching.|用成绩证明吧。我们看着呢。
+Splendid. This club has a bright future.|很好。这支俱乐部前途光明。
+I think I need to rest this week...|这周恐怕得休息了……
+I feel a bit heavy. Please add a rest day.|身体有点沉，请安排休息日。
+Coach, can we talk for a moment?|教练，能聊一会儿吗？
+I'm ready to learn a new skill!|准备好学新技能了！
+The ball looks huge lately. Send me out!|最近球看得特别清楚。派我上场吧！
+Things aren't going my way lately...|最近不太顺……
+Shall we set this week's policy first?|先定本周方针吧？
+How shall we plan training?|训练日程怎么安排？
+~ wins in a row! Let's keep it going.|连胜了！保持这个势头。
+~ won't be easy.|不好对付啊。
+All set. Call me anytime.|准备好了，随时叫我。
+We can't lose at home!|主场可不能输！
+Will the away fans come?|客场应援团会来吗？
+Club news|俱乐部消息
+Last match: ~|上场比赛：
+Drills|亲自训练
+Special drills with you at the controls. Higher scores mean more growth and new perks. Left this week: ~|教练亲自操作的特训。分数越高成长越大，还能学到特长。本周剩余 
+.|次。
+Balanced with few gaps. PERFECT rate decides it.|少有破绽的均衡型。PERFECT比例决定胜负。
+Many topspin attacks. Block, then counter.|上旋强攻多。先挡住再反击。
+Left-handed speed. Watch the ring early.|左手快攻，球速快。提早看圆环。
+Strong penhold forehand. Aim at the backhand.|直拍正手强攻。攻其反手。
+Keeps hitting the corners. Pick a fast player.|执着于打角落。推荐速度高的选手。
+Heavy backspin chops. Chop back, then a PERFECT drive.|强下旋削球。用削球周旋，再打PERFECT弧圈。
+Long pips flip the spin. Watch the spin mark to the end.|长胶会反转旋转。看清旋转标记到最后。
+Gets stronger in game 3. Aim for 2:0.|第3局会变强。争取2:0。
+~wk|周
+See another player|查看其他选手
+Policy|经营方针
+Done|完成
+Pick a card|选卡
+Done this week|本周完成
+Mon · Wed · Fri|一 · 三 · 五
+~ left|次剩余
+Home|主场
+Away|客场
+~ · Team match| · 团体赛
+This week's policy is set|本周方针已定
+No drills left this week|本周亲自训练已全部完成
+Female|女
+Male|男
+Sex|性别
+Face · Hair style|脸型 · 发型
+Skin|肤色
+Face detail|面部特征
+Round frame|圆框
+Square frame|方框
+Slim|苗条
+Large|高大
+Small|娇小
+Shoes|鞋子
+Shorts|短裤
+Main serve|招牌发球
+~ · each ~| · 每项 
+Lower|降低
+Raise|提高
+Hair · Glasses|头发 · 眼镜
+Body · Gear|身体 · 装备
