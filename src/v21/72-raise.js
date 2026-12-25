@@ -10,7 +10,7 @@ const RANKS=[['연습생',0,'#8a97b8'],['유망주',3.3,'#2fa36a'],['주전',4.3
 const rankOf=p=>{const v=ovr(p);let r=0;RANKS.forEach((x,i)=>{if(v>=x[1])r=i;});return Math.max(r,p.rk|0);};
 const rankPill=p=>{const r=RANKS[rankOf(p)];return `<span class="rkp" style="--rc:${r[2]}">${r[0]}</span>`;};
 const NODES={
-  atk1:['공격','묵직한 손목','PERFECT 구간 +4%',1],atk2:['공격','선제 공격','필살기 충전 +10%',1],atk3:['공격','끝내기 본능','9점부터 판정 +8%',2],atk4:['공격','에이스의 한 방','경기 시작 게이지 +25',3],
+  atk1:['공격','묵직한 손목','PERFECT 구간 +4%',1],atk2:['공격','선제 공격','필살기 충전 +10%',1],atk3:['공격','끝내기 본능','게임 막판 판정 +8%',2],atk4:['공격','에이스의 한 방','경기 시작 게이지 +25',3],
   def1:['수비','넓은 시야','GOOD 구간 +5%',1],def2:['수비','끈기','지고 있을 때 판정 +6%',1],def3:['수비','회전 읽기','상대 필살기 위력 절반',2],def4:['수비','철벽','GOOD 구간 +8%',3],
   men1:['멘탈','빠른 회복','매주 컨디션 +6',1],men2:['멘탈','체력 관리','경기 피로 -30%',1],men3:['멘탈','몰입','일정 훈련 성장 +15%',2],men4:['멘탈','강심장','단체전 승산 · 듀스에 강함',3]};
 const hasNode=(p,k)=>!!(p&&p.nodes&&p.nodes.includes(k));
@@ -23,8 +23,8 @@ function addBond(p,n){if(!p)return;initP(p);p.bond=clamp(Math.round((p.bond+n*(1
 function gainFr(p,k,v){initP(p);if(p.stats[k]>=capOf(p))return 0;p.fr[k]=(p.fr[k]||0)+v;const n=Math.floor(p.fr[k]*10+1e-6)/10;if(n>=.1){p.fr[k]-=n;const b=p.stats[k];addStat(p,k,n);return r1(p.stats[k]-b);}return 0;}
 {const _ge=gainExp;gainExp=function(p){initP(p);const l0=p.lv;const m=_ge.apply(this,arguments);const n=Math.floor(p.lv/2)-Math.floor(l0/2);if(n>0){p.skp+=n;m.push(`${p.name} 스킬 포인트 +${n}`);}if(p.lv>l0)logP(p,`Lv${p.lv} 달성`);return m;};}
 /* ----- 스킬 효과 ----- */
-{const _w=windows;windows=function(){const w=_w.apply(this,arguments);try{const p=M.pl;let f=1,g=1;if(hasNode(p,'atk1'))f*=1.04;if(hasNode(p,'def1'))g*=1.05;if(hasNode(p,'def4'))g*=1.08;if(hasNode(p,'atk3')&&Math.max(...M.score)>=9){f*=1.08;g*=1.08;}if(hasNode(p,'def2')&&M.score[1]>M.score[0]){f*=1.06;g*=1.06;}
-    if(hasNode(p,'men4')&&M.score[0]>=10&&M.score[1]>=10){f*=1.1;g*=1.1;}if(hasNode(p,'def3')&&M.oFx>0){const k=(OSP[M.oSp]||{win:.86}).win;const h=1/Math.sqrt(k);f*=h;g*=h;}const x=weekFx();if(x.win){f*=1+x.win;g*=1+x.win;}return {perf:w.perf*f,good:w.good*g};}catch(e){return w;}};}
+{const _w=windows;windows=function(){const w=_w.apply(this,arguments);try{const p=M.pl;let f=1,g=1;if(hasNode(p,'atk1'))f*=1.04;if(hasNode(p,'def1'))g*=1.05;if(hasNode(p,'def4'))g*=1.08;if(hasNode(p,'atk3')&&Math.max(...M.score)>=M.tgt-2){f*=1.08;g*=1.08;}if(hasNode(p,'def2')&&M.score[1]>M.score[0]){f*=1.06;g*=1.06;}
+    if(hasNode(p,'men4')&&M.score[0]>=M.tgt-1&&M.score[1]>=M.tgt-1){f*=1.1;g*=1.1;}if(hasNode(p,'def3')&&M.oFx>0){const k=(OSP[M.oSp]||{win:.86}).win;const h=1/Math.sqrt(k);f*=h;g*=h;}const x=weekFx();if(x.win){f*=1+x.win;g*=1+x.win;}return {perf:w.perf*f,good:w.good*g};}catch(e){return w;}};}
 {const _ag=addGauge;addGauge=function(n){return _ag.call(this,M&&hasNode(M.pl,'atk2')?n*1.1:n);};}
 {const _sm=startMatch;startMatch=function(){const r=_sm.apply(this,arguments);try{if(M&&!M.tut&&hasNode(M.pl,'atk4'))M.gauge=Math.min(100,(M.gauge||0)+25);}catch(e){}return r;};}
 {const _aw=advanceWeek;advanceWeek=function(next){const w0=S.week,s0=S.season;const r=_aw.apply(this,arguments);if(S&&!S.over&&(S.week!==w0||S.season!==s0)){S.players.forEach(p=>{initP(p);if(hasNode(p,'men1'))p.cond=Math.min(100,p.cond+6);p.oh.push(r1(ovr(p)));p.oh=p.oh.slice(-28);p.epw=0;});save();}return r;};}

@@ -1,0 +1,16 @@
+
+/* ===== v23 경기 ===== */
+#play .cbtn{position:relative;overflow:visible;touch-action:none}
+#play .cbtn.hold{transform:translateY(2px) scale(1.04);box-shadow:0 0 0 3px #fff,0 0 22px rgba(255,210,63,.9);z-index:3}
+#play .cbtn.hold::after{content:"";position:absolute;left:8%;right:8%;bottom:4px;height:5px;border-radius:9px;background:linear-gradient(90deg,#ffd23f 0 0) no-repeat 0/calc(var(--c,0)*100%) 100%,rgba(0,0,0,.4)}
+#play .cbtn.hold::before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:22px;margin-top:-11px;pointer-events:none;background:linear-gradient(#fff 0 0) no-repeat 0/0;--a:conic-gradient(from 45deg at 0 50%,#fff 0 0)}
+#play .cbtn .arl,#play .cbtn .arr{display:none}
+#play .spinlbl{display:none!important}
+.mode-adv #play .spinlbl{display:block!important}
+.ptmsg{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) scale(1.25);opacity:0;pointer-events:none;text-align:center;z-index:6;transition:opacity .16s,transform .16s;min-width:210px;padding:9px 40px 10px;background:linear-gradient(90deg,transparent,rgba(5,14,64,.82) 18% 82%,transparent)}
+.ptmsg.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.ptmsg b{display:block;font:400 25px/1.15 var(--f-disp);color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.45);white-space:nowrap}
+.ptmsg small{display:block;margin-top:2px;font:600 12.5px/1.3 var(--f-body);color:#cfe0ff;white-space:nowrap}
+.ptmsg.w b{color:#ffe27a}.ptmsg.w{background:linear-gradient(90deg,transparent,rgba(8,40,120,.86) 18% 82%,transparent)}
+.ptmsg.l{background:linear-gradient(90deg,transparent,rgba(92,12,34,.84) 18% 82%,transparent)}.ptmsg.l small{color:#ffd6dc}
+.ptmsg.hot b{font-size:32px;color:#ffd23f}

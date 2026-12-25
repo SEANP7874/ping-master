@@ -54,6 +54,10 @@ drawFansB=function(g,k,t,hype,wv){const src=arenaSrcB(k);if(!src||src.mode!=='bg
   g.restore();
   if(typeof M!=='undefined'&&M&&M.hypeT&&M.hypeSide==='home'){const t0=M.hypeT-1.2,e=CLOCK-t0;if(e>0&&e<2.4){const city=CITY[k]||CITY.seoul;const cols=[city.c,city.c2||'#ffffff','#ffd23f','#ffffff'];g.save();
     for(let i=0;i<54;i++){const x0=((i*37)%210)-25,sp=26+(i%5)*7;const y=-A_TOP+40+e*sp+(i%7)*6-20;if(y>bt+30)continue;const x=x0+Math.sin(e*4+i)*4;g.globalAlpha=Math.min(1,(2.4-e)*1.5);g.fillStyle=cols[i%4];g.save();g.translate(x,y);g.rotate(e*6+i);g.scale(1,Math.cos(e*9+i));g.fillRect(-1.1,-.6,2.2,1.2);g.restore();}g.restore();}}};
+// 8×8 점 그림을 둥근 도형으로 부풀려 그림 (다른 원화와 같은 매끈한 느낌)
+function iconHD(g,ic,x,y,sz,fg,bg2){const m=ICON[ic]||ICON.star,N=96;const lay=(f,col)=>{const [a,ag]=cvs(10,10);ag.fillStyle='#fff';for(let j=0;j<8;j++)for(let i=0;i<8;i++)if(f(m[j][i]))ag.fillRect(i+1,j+1,1,1);
+    const [b,bg]=cvs(30,30);bg.imageSmoothingEnabled=true;bg.imageSmoothingQuality='high';bg.drawImage(a,0,0,30,30);const [c,cg]=cvs(N,N);cg.imageSmoothingEnabled=true;cg.imageSmoothingQuality='high';cg.drawImage(b,0,0,N,N);const d=cg.getImageData(0,0,N,N),q=d.data,C=hexRGB(col);for(let p=0;p<q.length;p+=4){q[p+3]=clamp((q[p+3]-112)*9,0,255);q[p]=C[0];q[p+1]=C[1];q[p+2]=C[2];}cg.putImageData(d,0,0);return c;};
+  g.drawImage(lay(c=>c!=='.',fg),x,y,sz,sz);if(m.some(r=>String(r).includes('+')))g.drawImage(lay(c=>c==='+',bg2),x,y,sz,sz);}
 /* ----- 광고판: 또렷한 전광판 ----- */
 {const _ap=adPanel;const C2=new Map();adPanel=function(en,md,w){const key=en+'|'+md+'|'+w;let c=C2.get(key);if(c)return c;const H=96,K=H/72;w=Math.round(w*K);let g;const B=en==='AD'?null:brandOf(en);
   const base=(a,b)=>{const gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,a);gr.addColorStop(1,b);g.fillStyle=gr;g.fillRect(0,0,c.width,H);};
@@ -61,7 +65,7 @@ drawFansB=function(g,k,t,hype,wv){const src=arenaSrcB(k);if(!src||src.mode!=='bg
   else{[c,g]=cvs(w,H);
     if(md==='ad'){base('#14235e','#0a1238');g.font=`700 40px ${FONT_N}`;g.textAlign='center';g.textBaseline='middle';g.fillStyle='rgba(160,190,255,.62)';g.fillText('PING LEAGUE',w/2,H/2+4,w*.86);}
     else if(md.startsWith('ev:')){base('#fff3a0','#ffb800');const tx=md.slice(3);g.font=`64px ${FONT_D}`;g.textAlign='center';g.textBaseline='middle';g.fillStyle='#1a0a00';g.fillText(tx,w/2,H/2+4,w*.92);}
-    else{base(mixc(B.bg,'#ffffff',.12),shade(B.bg,.82));const ix=w*.05;const fz=60;g.font=`${fz}px ${FONT_D}`;const tw=Math.min(g.measureText(B.ko).width,w*.72);const tot=66+tw,x0=Math.max(ix,(w-tot)/2);drawIcon(g,B.ic,x0,H/2-24,B.fg,B.bg,6);g.textBaseline='middle';g.fillStyle=B.fg;g.fillText(B.ko,x0+64,H/2+4,w*.72);}}
+    else{base(mixc(B.bg,'#ffffff',.12),shade(B.bg,.82));const ix=w*.05;const fz=60;g.font=`${fz}px ${FONT_D}`;const av=w*.92-66,tw=Math.min(g.measureText(B.ko).width,av);const tot=66+tw,x0=Math.max(ix,(w-tot)/2);iconHD(g,B.ic,x0-3,H/2-29,58,B.fg,B.bg);g.textBaseline='middle';g.fillStyle=B.fg;g.fillText(B.ko,x0+64,H/2+4,av);}}
   g.fillStyle='rgba(255,255,255,.10)';g.fillRect(0,0,c.width,H*.4);g.fillStyle='rgba(0,0,0,.35)';g.fillRect(0,H-5,c.width,5);
   C2.set(key,c);if(C2.size>80)C2.delete(C2.keys().next().value);return c;};}
 

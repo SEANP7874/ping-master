@@ -1,0 +1,6 @@
+// 이벤트 · 회견 · 결산 화면 모아 찍기
+const L=require('./lib');const D=process.argv[2]||'/home/claude/v23/ev/';require('fs').mkdirSync(D,{recursive:true});(async()=>{const {b,p,errs}=await L.start({dpr:2,vp:{width:360,height:780}});const E=(f,a)=>p.evaluate(f,a);const w=t=>p.waitForTimeout(t);let n=0;const s=async t=>{await p.screenshot({path:D+String(n++).padStart(2,'0')+'_'+t+'.png'});};
+await L.newGame(p);await L.enter(p);await E(()=>{S.flags.tutDone=1;S.week=5;S.sponsors=S.sponsors||[];});
+const T=[['press_w',()=>mediaInterview(true,()=>{})],['press_l',()=>mediaInterview(false,()=>{})],['board',()=>boardWarning(()=>{})],['event',()=>{Math.random0=Math.random;v18Event(()=>{});}],['event2',()=>v18Event(()=>{})],['event3',()=>v18Event(()=>{})],['report',()=>{const snap={budget:S.budget-50,fans:S.fans-20,trust:S.trust};v18Report([],snap,()=>{});}],['season',()=>{S.week=14;S.clubs[0].w=9;S.clubs[0].l=5;S.clubs[0].pts=27;seasonEnd();}],['how',()=>openHowTo()],['set',()=>openSoundSet()],['news',()=>newsModal()],['team',()=>openTeamInfo('daegu')]];
+for(const [t,f] of T){try{await E(()=>{modalOnClose=null;closeModal();});await p.evaluate(f);await w(900);await s(t);}catch(e){console.log(t,e.message.slice(0,200));}}
+console.log(errs);await b.close();})();

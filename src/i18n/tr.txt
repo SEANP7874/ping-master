@@ -487,3 +487,245 @@ In-match back view|比赛背影
 New person|换个人
 Mix colors|混搭配色
 Beauty mark|美人痣
+Late-game judgement window +15%|局末判定范围 +15%
+Late-game judgement window -15%, training growth ×1.15|局末判定范围 -15%，训练成长 ×1.15
+Tap the button that matches the ring color as it closes in|圆环收拢时，点击同色按钮
+Relaxed|轻松
+Generous timing · rewards ×0.8|判定宽松 · 奖励 ×0.8
+Fierce|严酷
+Tougher rivals · rewards ×1.3|对手更强 · 奖励 ×1.3
+Tap the far court to pick a serve target|点击对方球台选择发球落点
+Opponent serves|对方发球
+Whirlwind serve!|旋风发球！
+Mega serve!|强力发球！
+Spin reversed!|旋转反转！
+Tap to hit, or hold early and release for a power shot|轻点击球，或提前按住再松开打出重击
+PERFECT serve|完美发球
+Good serve|好发球
+Weak serve|发球偏弱
+Chance ball!|机会球！
+Early|太早
+Megaton!|百万吨！
+Whirlwind!|旋风！
+Mirror counter!|镜面反击！
+Crescent!|新月！
+Just got it|勉强接住
+Third-ball attack!|第三板进攻！
+Power shot!|重击！
+Rival smash!|对手扣杀！
+The transfer market opens in weeks 1 and 2.|转会市场在第1至2周开放。
+Transfer market open (weeks~|转会市场开放中（第
+)|周）
+Open ·~|开放中 · 第
+Overall~|综合~
+Swap candidates until you find a face you like, or create your own player.|可以更换候选人直到满意，也可以亲手创建选手。
+10-shot rally|10拍对攻
+20-shot rally|20拍对攻
+100 PERFECTs|100次完美
+Achievement ·~|达成成就 ·~
+3rd ball|第三板
+Nice|漂亮
+|战
+How to play it|怎么打
+Who plays|谁上场
+Win two of three matches to take the tie. Tap a slot, then pick a player below.|三场赢两场即获胜。点击位置，再从下方选择选手。
+Set tactics|制定战术
+Match you play|亲自上场
+Watch all|全部观战
+Coach only|只当教练
+Team tactics|团队战术
+Controls|操作
+Auto footwork, you time and aim|自动跑位，掌握时机和落点
+You move too · rewards ×1.6|跑位也由你控制 · 奖励 ×1.6
+Points per game|每局分数
+Difficulty|难度
+~style.~|打法。
+Rating~|能力~
+Build the analysis lab to see ratings|建造分析室后可查看能力
+Difficulty rewards ×|难度奖励 ×
+You coach all three matches from the bench. When you call the time-out decides the tie. Slightly less EXP than playing yourself.|三场都在场边指挥。何时叫暂停决定胜负。经验比亲自上场略少。
+Back|返回
+Late-game judgement +8%|局末判定 +8%
+Open|空当
+Smash winner!|扣杀得分！
+Too fast to chase|快得追不上
+Ace!|发球直接得分！
+Untouched|碰都没碰到
+Wrong-footed!|打反方向！
+Hit behind the guard|打向没防守的一侧
+Corner winner!|打中边角！
+Slipped away into the corner|从角落溜走
+Right through!|直接穿透！
+Too quick for the feet|脚步跟不上
+Drop shot!|放短成功！
+Fell just over the net|落在网前
+Special move hit!|必杀技命中！
+The serve shook them|发球打乱了节奏
+Return error|接发球失误
+Weak spot hit!|击中弱点！
+They hate that spin|对手讨厌的旋转
+Forced an error|逼出失误
+Missed on the run|跑动中失误
+Overpowered|被重球压制
+Beaten by spin and pace|输给旋转和力量
+Rival error|对手失误
+Missed|漏球
+Press when the rings meet|圆环重合时按下
+Overpowered|力量不足
+PERFECT keeps it safe|完美接球就安全
+Aimed too wide|落点太偏
+Go for corners with PERFECT|瞄准边角时要打出完美
+Serve fault|发球失误
+Release in the yellow zone|在黄色区域松开
+Out of reach|够不到
+Move earlier|提前移动
+Misread the spin|判断错旋转
+~→~|用~
+Point|得分
+Point lost|失分
+Net|下网
+Out|出界
+Wide|边线出界
+One shot and it is over.|一板就结束。
+Blink and you will miss it.|一眨眼就结束了。
+I will get every ball back.|每个球我都会接回去。
+No gaps here.|没有破绽。
+Can you read this one?|这个球你看得懂吗？
+{A} smashes, no stopping that|{A}扣杀，挡不住
+Power shot! The momentum swings to {a}|重击！气势转向{a}
+{A} drives it into the corner|{A}弧圈球打进边角
+{a} finds the open court|{a}精准打到空当
+{a} wins it with spin|{a}的旋转动摇了对手
+{B} puts it in the net|{B}打球下网
+{a} pressures the rival into the net|{a}施压，对手下网
+{B} hits it long|{B}打球过长
+{a} hangs on until the rival cracks|{a}顶住，对手先崩溃
+{B} takes it with a smash|{B}扣杀得一分
+Beaten by a heavy ball|被重球打穿
+{B} finds the far corner|{B}打到反方向的边角
+Half a step late|脚步慢了半拍
+{A} puts it in the net|{A}打球下网
+Into the net, so close|可惜下网
+{A} goes just long|{A}稍微打长了
+A touch shorter and it was in|再短一点就进了
+|
+Push harder|压上去
+Go on the attack|积极进攻
+Your own rhythm|按你的节奏
+Catch your breath|找回呼吸
+Used|已使用
+After this point|这一分之后
+Once only|仅一次
+Normal speed|正常速度
+~vs~|~对~
+: singles begins.~|单开始。
+~steps onto the court|站上球台
+~points in a row, riding the wave|分连得，势头正旺
+Rival:~|对手连得
+~in a row. Time to break it up|分，需要打断
+Dropped a game|丢了一局
+Took a game|拿下一局
+Final game. No reason to save the time-out|最后一局，没有理由再留着暂停
+Time to use the time-out|该叫暂停了
+Your player looks to the bench. What do you say?|选手看向场边。要说什么？
+The call worked. The attack is alive again|指示奏效，进攻恢复了
+Trying too hard. More errors now|用力过猛，失误变多了
+Settled down and steady again|稳住呼吸，恢复稳定
+A nod, and a different look in the eyes|点点头，眼神变了
+Nods and heads back to the court|点点头，回到球台
+: singles won|单胜利
+: singles lost|单失利
+~wins one for the team|为团队拿下一分
+|
+|
+~hangs the head. The next match matters even more|低下了头。下一场更加重要
+Warming up|正在热身
+Training together in sync|默契地一起训练
+Starting with an easy warm-up|从轻松热身开始
+Working up a sweat|开始出汗
+Last day, full focus|最后一天，集中精神
+Max|上限
+Took it easy this week to recover|这周放松休养
+When a bar fills up, the ability rises by 0.1|进度条填满后，能力提升0.1
+Week $1|第$1周
+Where will you start?|从哪座城市开始
+Back to start|回到开头
+Pick another city|重新选择城市
+Name your club|为俱乐部取名
+Start in this city|从这座城市开始
+Found the club|创立俱乐部
+Club name (up to 14 characters)|俱乐部名称（最多14字）
+Diff~|净胜局~
+3 points per win. Finish first after 14 weeks to win the title|每胜得3分。14周结束时排名第一即夺冠
+This week|本周
+Finish your first season to see records here|完成第一个赛季后，这里会留下记录
+Clubs|俱乐部
+Records|记录
+~wk ·~|周 ·~
+Defeat|失利
+Finances|经营
+Level up!|等级提升！
+Mission ·~|任务 ·~
+Sponsor exposure|赞助曝光
+It is all thanks to the players|这都是选手们的功劳
+Board trust +3 · player morale +3|董事会信任 +3 · 选手士气 +3
+The next club is no match for us either|下一个对手也不是我们的对手
+Fans +25 · next rival gets stronger|粉丝 +25 · 下个对手变强
+We dedicate this win to our fans|把这场胜利献给球迷
+Fan happiness +8 · fans +10|球迷满意度 +8 · 粉丝 +10
+The responsibility is mine as coach|责任在我这个教练
+Board trust +2 · player morale +4|董事会信任 +2 · 选手士气 +4
+The players lacked focus today|选手们的专注力有些不足
+Board trust -1 · player morale -8 · fans -5|董事会信任 -1 · 选手士气 -8 · 粉丝 -5
+We will prove ourselves in the next match|下一场我们一定证明自己
+Fans +8 · trust +4 if you win next, -6 if you lose|粉丝 +8 · 下场赢了信任 +4，输了 -6
+What was the secret to today's win?|今天获胜的秘诀是什么？
+Reporter|记者
+Five losses in a row cost you 8 trust. The next few matches will decide your job.|五连败让信任下降了8。接下来几场比赛将决定教练的去留。
+Trust now~|当前信任~
+~· dismissed at 0|~· 降到0即解雇
+Chairman|董事长
+~· overall~|~· 综合~
+Tap to skip|点击跳过
+Tap|轻点
+Press the button that matches the ring as it closes in. Get it exact for a PERFECT|圆环向中心收拢时按下同色按钮。时机正好就是完美
+Hold and release|按住再松开
+Hold early to build power, then release as the ring closes for a power shot. Never let go and you just play it safe|提前按住可以蓄力，圆环收拢时松开就是重击。一直不松开则只是稳稳回球
+Hold and slide|按住滑动
+Slide left or right to aim. Send it away from the side they guard to wrong-foot them|左右滑动选择落点。打向对手没防守的一侧就是打反方向
+Orange trail|橙色尾迹
+Drive · Block|弧圈 · 挡球
+Blue trail|蓝色尾迹
+Chop · Drive|削球 · 弧圈
+Green trail|绿色尾迹
+Follow the ring color|跟随圆环颜色
+Three PERFECTs in a row set the ball on fire. Fill the gauge at Lv5 or higher to use a special move.|连续三次完美，球会燃烧。达到Lv5并蓄满能量即可使用必杀技。
+Serve: tap the far court for a target, hold the button and release in the yellow zone|发球：点击对方球台选定落点，按住按钮并在黄色区域松开
+Sound and vibration|声音和振动
+Vibration|振动
+Whole arena|整个球场
+Bigger players|放大选手
+Points per game|每局分数
+Standard rewards|标准奖励
+Rewards ×|奖励 ×
+As the ring closes in|圆环向中心收拢时
+tap the button of the same color|轻点同色按钮
+Hold early, release for a power shot|提前按住，松开就是重击
+Never let go and you play it safe|一直不松开则稳稳回球
+Hold and slide to aim|按住并左右滑动选择落点
+Send it to the open side to wrong-foot them|打向空当就是打反方向
+Last match|上一场
+~done: +|达成可得 +
+Missions this week|本周任务
+Achievements~|成就~
+~final standing|最终排名
+Season MVP|赛季最佳选手
+Next season,~|下赛季
+~begins.~|开始。
+~won|胜利
+Everything looks steady. Keep doing what you are doing|各项指标都很稳定，继续保持就好
+No effect yet|暂无效果
+Reveals rival weak spots and spin habits, rival errors +2%, shows market talent|公开对手弱点和旋转习惯，对手失误 +2%，显示市场球员天赋
+~RALLY!|拍对攻！
+GAME!|拿下一局！
+SPECIAL!|必杀技！

@@ -3,7 +3,7 @@
   <script>
   if('serviceWorker' in navigator){
     // 게임 본체는 늘 새 버전을 먼저 받으므로 다시 불러올 필요가 없음 (오프닝이 두 번 나오던 원인 제거)
-    window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js?v=202612251059').then(r=>{try{r.update();}catch(e){}}).catch(()=>{});});}
+    window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js?v=202612251820').then(r=>{try{r.update();}catch(e){}}).catch(()=>{});});}
   // 설치형 앱에서 화면 꺼짐 방지(경기 중) · 뒤로가기 실수 방지
   try{if('wakeLock' in navigator)document.addEventListener('pointerdown',function w(){navigator.wakeLock.request('screen').catch(()=>{});document.removeEventListener('pointerdown',w);});}catch(e){}
   </script>

@@ -52,7 +52,7 @@ acceptSponsor=(_as=>function(i){const o=S.spOffers[i];if(!o||slotUsed(o.slot)>=S
 
 /* ----- 구단 건물 ----- */
 let ROOM=null,NOPG=false;
-const ROOMS=[['board','이사회실','img/scene/board.webp',['BOARD']],['money','재무실','img/ui/bg_home.webp',['KPI','SEASON P&L']],['spon','스폰서 라운지','img/ui/bg_market.webp',['SPONSORS']],['ticket','매표소','img/ui/bg_league.webp',['TICKETING']],['shop','굿즈샵','img/ui/bg_squad.webp',['MERCHANDISE']],['staff','스태프룸','img/ui/bg_club.webp',['STAFF']],['fac','시설 공사','img/arena/training_bg.webp',['FACILITIES']]];
+const ROOMS=[['board','이사회실','img/scene/board.webp',['BOARD']],['money','재무실','img/ui/bg_home.webp',['KPI','SEASON P&L']],['spon','스폰서 라운지','img/ui/bg_market.webp',['SPONSORS']],['ticket','매표소','img/ui/bg_league.webp',['TICKETING']],['shop','굿즈샵','img/ui/bg_squad.webp',['MERCHANDISE']],['staff','스태프룸','img/ui/bg_club.webp',['STAFF']],['fac','시설 공사','img/ui/gym.webp',['FACILITIES']]];
 {const _rc=renderClub;renderClub=function(){raiseInit();NOPG=true;let r;try{r=_rc.apply(this,arguments);}finally{NOPG=false;}const el=$('#scr-club');const boxes=[...el.querySelectorAll(':scope>.box')];const of=b=>{const t=(b.querySelector('.lbl')||{}).textContent||'';return ROOMS.find(R=>R[3].some(k=>t.startsWith(k)));};
     const h=el.querySelector(':scope>h2');if(h)h.remove();boxes.forEach(b=>{const R=of(b);b.hidden=!ROOM||!R||R[0]!==ROOM;});
     const info={board:`신임 ${S.trust}`,money:won(S.budget),spon:`${S.sponsors.length}건 · 주 ${sponsorWeekly()}만`,ticket:`${(S.ticket*1000).toLocaleString('ko-KR')}원`,shop:`재고 ${S.merch.stock}개`,staff:`${Object.values(S.staff).filter(Boolean).length}명`,fac:`Lv 합계 ${sum(Object.values(S.fac))}`};const nw={spon:S.spOffers.length,board:S.trust<30,shop:S.merch.stock===0};
