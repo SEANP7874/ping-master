@@ -729,3 +729,24 @@ Reveals rival weak spots and spin habits, rival errors +2%, shows market talent|
 ~RALLY!|拍对攻！
 GAME!|拿下一局！
 SPECIAL!|必杀技！
+Run where you tap and collect stars|跑到点击的位置收集星星
+READY!|准备！
+DONE!|训练结束！
+Cup shots|击倒纸杯
+Board break|击破木板
+Ladder steps|绳梯步伐
+Spin lab|旋转研究室
+Candle calm|烛光冥想
+Jump rope|跳绳
+Sauna day|桑拿休息
+Coach talk|教练面谈
+Video study|录像分析
+~GO!|加油
+GO GO|加油
+SMASH IT|扣杀！
+PING IS LIFE|乒乓人生
+ONE MORE!|再来一分
+HI MOM|妈妈我在这
+Left|左
+Center|中
+Right|右
