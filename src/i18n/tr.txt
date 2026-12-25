@@ -470,3 +470,20 @@ Lower|降低
 Raise|提高
 Hair · Glasses|头发 · 眼镜
 Body · Gear|身体 · 装备
+Style|装扮
+Pick your own color|自选颜色
+Skin tone|肤色
+Eye color|瞳色
+Nose strip|鼻贴
+Two lines|双线
+Heart|爱心
+Star|星星
+Cheek paint|脸颊彩绘
+Tip color (two-tone)|发尾颜色（双色）
+Racket|球拍
+Shot effect|击球特效
+Gear|装备
+In-match back view|比赛背影
+New person|换个人
+Mix colors|混搭配色
+Beauty mark|美人痣

@@ -1,0 +1,1 @@
+const L=require('./lib');(async()=>{const {b,p,errs}=await L.start({page:'_art.html'});await p.screenshot({path:'art0.png'});await L.newGame(p);await L.enter(p);await p.screenshot({path:'art1.png'});console.log(errs);await b.close();})();

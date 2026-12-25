@@ -1,0 +1,7 @@
+// 기기 조건(360x780 · 3배) 경기 · 훈련 화면
+const L=require('./lib');const tag=process.argv[2]||'d';const pool=process.argv[3]||'m_average';(async()=>{const {b,p,errs}=await L.start({dpr:3,vp:{width:360,height:780}});const E=(f,a)=>p.evaluate(f,a);const w=t=>p.waitForTimeout(t);await L.newGame(p);await L.enter(p);await E(pool=>{S.flags.tutDone=1;for(const q of S.players)if(!q.ace)q.look=decoLook(mixLook({pool,num:7}));},pool);
+await E(()=>{startMatch(S.players[1].id,'basic');});await w(9000);await p.mouse.click(180,300);await w(2500);await p.screenshot({path:tag+'_s.png'});
+console.log(await E(()=>JSON.stringify({RES,CH,cw:cv.width,ch:cv.height,Z:CAM_Z,T:CAM_T,XM,st:M&&M.state,sh:[...MIX.sheets.values()].map(m=>[m.ok,m.fail,m.imgs.length]),fans:[...FANB.keys()]})));
+await E(()=>{const b=document.querySelector('#svBtn');});const bx=await p.locator('#svBtn').boundingBox();if(bx){await p.mouse.move(bx.x+50,bx.y+20);await p.mouse.down();await w(650);await p.mouse.up();}await w(700);await p.screenshot({path:tag+'_r.png'});
+for(let i=0;i<12&&(await E(()=>M.state))==='rally';i++){await E(()=>{const b=M.ball;if(b&&b.from==='o'&&!b.resolved&&Math.abs(b.t0+b.dur-CLOCK)<.12)press('drive');});await w(120);if(i===6)await p.screenshot({path:tag+'_r2.png'});}
+await E(()=>{stopPlay();M=null;TM=null;});await w(500);await E(()=>{S.trainLeft=2;startTraining('foot',S.players[2].id,'mid');});await w(8000);await p.screenshot({path:tag+'_t.png'});console.log(errs);await b.close();})();

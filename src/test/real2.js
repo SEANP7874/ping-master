@@ -1,0 +1,6 @@
+// 실제 랠리를 자동 입력으로 진행 (에이스 · 생성 선수)
+const L=require('./lib');(async()=>{const {b,p,errs}=await L.start({dpr:3,vp:{width:360,height:780}});const E=(f,a)=>p.evaluate(f,a);const w=t=>p.waitForTimeout(t);await L.newGame(p);await L.enter(p);await E(()=>{S.flags.tutDone=1;S.players[1].look=decoLook(mixLook({pool:'m_kid',num:21}));S.players[1].hand='L';});
+let n=0;for(const i of [0,1]){await E(i=>{startMatch(S.players[i].id,'basic');for(const k in M.pl.stats||{}){}} ,i);for(let t=0;t<30&&!(await E(()=>M&&M.state==='serve'));t++){await w(400);if(t>12)await p.mouse.click(180,300);}
+ await E(()=>{window.__a=setInterval(()=>{try{if(!M)return;if(M.state==='serve'&&curServer()==='p'&&!M.ball){const s=document.querySelector('#svBtn');if(s){s.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true}));setTimeout(()=>s.dispatchEvent(new PointerEvent('pointerup',{bubbles:true})),650);}}const q=M.ball;if(q&&q.from==='o'&&!q.resolved&&Math.abs(q.t0+q.dur-CLOCK)<.06)press(Math.random()<.3?'smash':'drive');}catch(e){}},25);});
+ for(let k=0;k<9;k++){await w(1300);await p.screenshot({path:`rr${n++}.png`});}console.log(await E(()=>JSON.stringify([M.score,M.state,M.rally,RQ.cap])));await E(()=>{clearInterval(window.__a);stopPlay();M=null;});await w(400);}
+console.log(errs);await b.close();})();
